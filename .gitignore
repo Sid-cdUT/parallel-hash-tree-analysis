@@ -1,0 +1,23 @@
+# Compiled programs
+htree
+htree_bench
+*.o
+
+# Python environment
+__pycache__/
+.venv/
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+
+# Local environment and credentials
+environment.txt
+.env
+*.pem
+*.key
+
+# Large input datasets
+tc[1-5]
