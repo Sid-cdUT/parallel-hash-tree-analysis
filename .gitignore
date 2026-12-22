@@ -21,3 +21,23 @@ environment.txt
 
 # Large input datasets
 tc[1-5]
+
+# Editor temporary files and backups
+*.swp
+*.swo
+*.bak
+*~
+
+# Additional compiled files
+*.exe
+*.out
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Private documents and local backups
+*transcript*
+*Transcript*
+*.backup
+terminal_output*.txt
